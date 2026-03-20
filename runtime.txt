@@ -1,0 +1,7 @@
+# Configuración de Render para despliegue automático
+# Ver: https://render.com/docs
+
+# Variables de entorno de producción
+# Se configuran en el dashboard de Render
+
+python_version=3.11.0
